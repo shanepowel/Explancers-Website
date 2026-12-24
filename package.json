@@ -6,7 +6,7 @@
   "dependencies": {
     "bulma": "^0.9.4",
     "decap-cms-app": "^3.19.0",
-    "decap-cms-media-library-cloudinary": "^3.2.0",
+    "decap-cms-media-library-cloudinary": "^3.2.1",
     "decap-cms-media-library-uploadcare": "^3.3.0",
     "gatsby": "^5.16.1",
     "gatsby-plugin-decap-cms": "^4.0.4",
